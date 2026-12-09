@@ -8,11 +8,44 @@ PC installed with SCILAB.
 
 # PROGRAM: 
 ```
-
+clc ; 
+close ; 
+M=input('Enter the Odd Filter Length ='); 
+Wc=input('Enter the Digital Cut off frequency ='); 
+alpha= (M -1)/2 // Center Value 
+for n = 1:M 
+if (n ==alpha+1) 
+hd(n) = 1-Wc/ %pi ; 
+else 
+hd(n) = -sin(Wc *((n -1)-alpha)) /(((n -1)-alpha)*%pi); 
+end 
+end 
+// Blackman Window 
+for n = 1:M 
+W(n) = 0.42-(0.5*cos((2*%pi*(n-1))/(M-1)))+(0.08*cos((4*%pi*(n-1))/(M-1))); 
+end 
+//Windowing filter coefficients 
+h = hd.*W; 
+disp(h,'Filter Coefficients are') 
+[hzm,fr]= frmag (h,256) ; 
+subplot(2 ,1 ,1) 
+plot(2*fr, hzm) 
+xlabel( ' Normalized Digital Frequency w'); 
+ylabel( 'Magnitude '); 
+title( ' Frequency Response of FIR HPF using Blackman Window ') 
+hzm_dB = 20* log10 (hzm); 
+subplot (2 ,1 ,2); 
+plot(2*fr , hzm_dB); 
+xlabel( ' Normalized Digital Frequency W' ); 
+ylabel( 'Magnitude in dB'); 
+title('Frequency Response of FIR HPF using Blackman Window');
 ```
-# OUTPUT: 
+# CALCULATION:
+<img width="960" height="1280" alt="image" src="https://github.com/user-attachments/assets/3fa7bd47-6d58-4f87-a027-6a837880b247" />
+<img width="960" height="1280" alt="image" src="https://github.com/user-attachments/assets/3e6c87e6-7a25-4161-8ecd-fd7344229ebf" />
 
-<img width="1917" height="892" alt="image" src="https://github.com/user-attachments/assets/7d12a78a-346f-49eb-ad42-ad42fd9d4e85" />
+# OUTPUT: 
+<img width="1392" height="1077" alt="image" src="https://github.com/user-attachments/assets/75ed892f-8be5-4d2b-9f6b-7d8ee9f8e797" />
 
 # RESULT: 
 
