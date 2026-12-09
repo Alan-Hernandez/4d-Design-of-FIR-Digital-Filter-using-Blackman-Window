@@ -61,7 +61,7 @@ Thus design of low pass FIR digital filter using-Blackman-Window waveforms were 
 PC installed with SCILAB. 
 
 # PROGRAM: 
-
+```
 clc;
 clear;
 close;
@@ -100,7 +100,7 @@ H_dB = 20 * log10(H);
 plot(w_freq, H_dB);
 xtitle('Magnitude Response', 'Normalized Frequency', 'Magnitude (dB)');
 xgrid(1);
-
+```
 # OUTPUT: 
 
 <img width="1917" height="893" alt="image" src="https://github.com/user-attachments/assets/a295231f-d212-4f26-aadc-3476079f5e6e" />
@@ -114,7 +114,7 @@ Thus design of HIGH pass FIR digital filter using-Blackman-Window waveforms were
 PC installed with SCILAB. 
 
 # PROGRAM: 
-
+```
 clc;
 clear;
 close;
@@ -154,7 +154,7 @@ H_dB = 20 * log10(H);
 plot(w_freq, H_dB);
 xtitle('Magnitude Response', 'Normalized Frequency', 'Magnitude (dB)');
 xgrid(1);
-
+```
 # OUTPUT: 
 
 <img width="1917" height="896" alt="image" src="https://github.com/user-attachments/assets/ab60d942-11d4-4105-ae1e-2e1d3356e5bd" />
@@ -169,7 +169,7 @@ Thus design of BAND pass FIR digital filter using-Blackman-Window waveforms were
 PC installed with SCILAB. 
 
 # PROGRAM: 
-
+```
 clc;
 clear;
 close;
@@ -209,7 +209,7 @@ H_dB = 20 * log10(H);
 plot(w_freq, H_dB);
 xtitle('Magnitude Response', 'Normalized Frequency', 'Magnitude (dB)');
 xgrid(1);
-
+```
 # OUTPUT: 
 
 <img width="1917" height="896" alt="image" src="https://github.com/user-attachments/assets/9e9e9f05-4116-46e9-8e1d-dc520fcdebc9" />
