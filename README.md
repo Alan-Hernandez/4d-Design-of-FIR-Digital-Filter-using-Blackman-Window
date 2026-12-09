@@ -90,9 +90,6 @@ xlabel( ' Normalized Digital Frequency W' );
 ylabel( 'Magnitude in dB'); 
 title('Frequency Response of FIR HPF using Blackman Window');
 ```
-# CALCULATION:
-<img width="960" height="1280" alt="image" src="https://github.com/user-attachments/assets/8784a9af-342a-46c2-a351-fd86d6c46222" />
-<img width="960" height="1280" alt="image" src="https://github.com/user-attachments/assets/375105ec-c146-42a9-87d1-eea1bd56b1e0" />
 
 # OUTPUT: 
 
